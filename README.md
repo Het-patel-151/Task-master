@@ -1,6 +1,6 @@
 # React Task Master 🚀
 
-A complete, production-ready React project demonstrating:
+project consist of
 
 - ✅ JSX, Components, Props
 - ✅ useState, useEffect, useReducer, useContext, useRef, custom hooks
